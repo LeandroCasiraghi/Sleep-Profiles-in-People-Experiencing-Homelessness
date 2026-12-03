@@ -44,13 +44,13 @@ There are 102 unique participants, 7 of whom were recorded in both seasons. Part
 - Sleep timing variables can be derived from `onset` and `offset`: clock times are expressed in hours relative to midnight (22:30 = −1.5), and the duration of an episode is `offset − onset`. Midsleep is the midpoint of the episode.
 - A *sleepless night* is a night with no sleep detected by actigraphy or reported in the diary while the watch was worn (see the paper's Methods). When average sleep per day is computed including sleepless nights, they count as 0 h.
 - `sleepless_nights.csv` contains a row for every participant-season with sleep episodes (0 where no sleepless night was recorded) plus one additional row for a participant-season whose 7 sleepless nights have no accompanying sleep episodes under that season label (`P045`, Tent, Summer). These nights are included in the night-level comparison (Table 2 of the paper) but, having no episodes in that season, not in the participant-level comparison.
-- The season label of `sleep_episodes.csv` follows the paper's analysis. For one Tent participant (the same one mentioned in the previous note) all episodes (recorded in September–October) are labelled Winter.
+- The season label of `sleep_episodes.csv` follows the paper's analysis.
 - `locomotor_activity_metrics.csv` contains the mean over each participant-season's uninterrupted ≥7-day segments (`n_segments`) of IS, IV, RA, L5 and M10 computed with the `nparACT` R package on 1-min epochs, as described in the Methods.
 
 ## License and citation
 
 These data are released under the [Creative Commons Attribution-NonCommercial 4.0 International license (CC BY-NC 4.0)](https://creativecommons.org/licenses/by-nc/4.0/) (full text in `LICENSE`). You are free to share and adapt them for **non-commercial** purposes, provided that you **cite the paper**:
 
-> Rice A, Casiraghi LP, Rodríguez Ferrante G, Kahn JW, Gildee C, Almquist ZW, Hagopian A, Martin MA, de la Iglesia HO. Actigraphy-Based Objective Sleep Profiles in People Experiencing Homelessness Under Different Conditions and Seasons. *[Journal, year, DOI]*
+> Rice A, Casiraghi LP, Rodríguez Ferrante G, Kahn JW, Gildee C, Almquist ZW, Hagopian A, Martin MA, de la Iglesia HO. Actigraphy-Based Objective Sleep Profiles in People Experiencing Homelessness Under Different Conditions and Seasons. *[Sleep, 2026]*
 
 Do not attempt to identify participants or to link these data with other sources for that purpose.
